@@ -1,0 +1,12 @@
+{
+  "carros": [
+    {
+      "id": "YPQSFYHvb3c"
+    },
+    {
+      "ano": 2020,
+      "id": "VSh3W9MsIIk"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

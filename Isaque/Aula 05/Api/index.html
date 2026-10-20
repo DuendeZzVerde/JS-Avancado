@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Cadastro de carros</title>
+    
+</head>
+<body>
+    <form id="formulario-cadastrar">
+        <h2>Cadastro de carros:</h2>
+        <div class="campo-modelo">
+            <label for="modelo">Modelo:</label>
+            <input type="text" id="modelo" placeholder="Digite o modelo">
+        </div>
+        <div class="campo-fabricante">
+            <label for="fabricante">Fabricante:</label>
+            <input type="text" id="modelo" placeholder="Digite o fabricante">
+        </div>
+        <div class="campo-ano">
+            <label for="ano">Ano:</label>
+            <input type="text" id="modelo" placeholder="Digite o ano">
+        </div>
+        <button type="submit">Cadastrar</button>
+    </form>
+
+    <div class="card">
+        <h2>Carros Cadastrados: <span id="quantidade">0</span></h2>
+        <ol class="lista" id="lista">
+            <li class="card-carro">
+                <h3>Modelo: Fusion</h3>
+                <h3>Fabricante: Ford</h3>
+                <h3>Ano: 2024</h3>
+            </li>
+        </ol>
+    </div>
+
+    <div class="acoes" id="acoes">
+        <h3>O que deseja fazer?</h3>
+        <button id="btnAtualizar">Atualizar</button>
+        <button id="btnExcluir">Excluir</button>
+        <button id="btnCancelar">Cancelar</button>
+    </div>
+
+    <form id="formulario-atualizar" class="oculto">
+        <h2>Atualizar carro:</h2>
+        <div class="campo-modelo">
+            <label for="modelo">Modelo:</label>
+            <input type="text" id="modelo" placeholder="Digite o modelo">
+        </div>
+        <div class="campo-fabricante">
+            <label for="fabricante">Fabricante:</label>
+            <input type="text" id="modelo" placeholder="Digite o fabricante">
+        </div>
+        <div class="campo-ano">
+            <label for="ano">Ano:</label>
+            <input type="text" id="modelo" placeholder="Digite o ano">
+        </div>
+        <button type="submit">Cadastrar</button>
+    </form>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+{
+  "produtos": [
+    {
+      "nome": "Teclado",
+      "valor": 59.9,
+      "qtdEstoque": 10,
+      "id": "R8Iu4bywasU"
+    },
+    {
+      "nome": "Máquina do Mistério",
+      "valor": 19.69,
+      "qtdEstoque": 41,
+      "id": "o6FQX_ag4QU"
+    },
+    {
+      "nome": "Amigurumi",
+      "valor": 18.02,
+      "qtdEstoque": 16,
+      "id": "G7CGnI00GL4"
+    },
+    {
+      "nome": "Pista Tubarão do Hot Wheels",
+      "valor": 20.03,
+      "qtdEstoque": 23,
+      "id": "e2aNsjneSII"
+    },
+    {
+      "nome": "Lego",
+      "valor": 67.69,
+      "qtdEstoque": 3,
+      "id": "KPhhkmh6240"
+    },
+    {
+      "nome": "Torta na cara",
+      "valor": 21.08,
+      "qtdEstoque": 1,
+      "id": "C7IbWgNbCr0"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
